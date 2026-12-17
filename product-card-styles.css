@@ -1,0 +1,166 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.product-card {
+    display: flex; /* Используем Flexbox для расположения изображения и информации */
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 800px;
+    width: 90%;
+    margin: 20px;
+}
+
+.product-image {
+    flex: 1; /* Изображение занимает доступное пространство */
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.product-info {
+    flex: 1.5; /* Информация занимает больше пространства */
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-title {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.product-rating .stars {
+    color: #f39c12;
+    font-size: 1.2em;
+}
+
+.product-rating .rating-text {
+    font-size: 0.9em;
+    color: #888;
+    margin-left: 5px;
+}
+
+.product-price {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.product-price .old-price {
+    color: #888;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.product-price .current-price {
+    color: #27ae60;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.product-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #ecf0f1;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.btn-secondary:hover {
+    background-color: #dbe4e6;
+}
+
+.btn-icon {
+    background-color: #f1c40f;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 1.2em;
+}
+
+.btn-icon:hover {
+    background-color: #f39c12;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .product-card {
+        flex-direction: column; /* На мобильных устройствах элементы располагаются вертикально */
+    }
+
+    .product-image {
+        height: 250px; /* Фиксированная высота для изображения на мобильных */
+    }
+
+    .product-info {
+        padding: 15px;
+    }
+
+    .product-actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
